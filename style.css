@@ -60,7 +60,7 @@ nav a:hover{border-color:var(--line)}nav a[aria-current]{border-color:var(--teal
 
 /* About */
 .about .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 72px}
-.about .b p+p{margin-top:18px}.about .b p{font-size:19px}
+.about .b p{font-size:19px;margin-top:18px}.about .b h2:not(:first-child){margin-top:44px}
 .about ol{list-style:none;counter-reset:s;margin:24px 0 0;padding:0}
 .about li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding-bottom:24px;position:relative}
 .about li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:800 20px Gabarito,sans-serif;z-index:1}
